@@ -1,0 +1,32 @@
+Checking your app
+
+  PASS  This is an Expo project, with expo-crypto, expo-secure-store and navigation installed
+  PASS  The app's files are the kit's: the three screens, AuthContext and the logic
+  PASS  The account is kept in secure storage under one key, and read back (done for you)
+  PASS  checkEmail: an empty box asks for the email address (TODO 1)
+  PASS  checkEmail accepts an address that looks right, with spaces or capitals around it (TODO 1)
+  PASS  checkEmail turns down text that is not an email address (TODO 1)
+  PASS  checkPassword: at least 8 characters, and spaces count (TODO 2)
+  PASS  checkPassword: at most 64 characters (TODO 2)
+  PASS  checkPassword turns down the most common passwords, in any capitals (TODO 2)
+  PASS  checkPassword turns down a password with the email name in it (TODO 2)
+  PASS  checkPassword gives one message, in order: length, then common, then the name (TODO 2)
+  PASS  makeAccount keeps the email, a salt, the hash and the time, and nothing else (TODO 3)
+  PASS  The salt is 16 random bytes, written as 32 hex characters (TODO 3)
+  PASS  The hash is SHA-256 of the salt, a colon and the password (TODO 3)
+  PASS  The password itself is kept nowhere, and never written to the log (TODO 3)
+  PASS  The same password gives a different salt and hash on each account (TODO 3)
+  PASS  checkLogin with no account on the phone says to sign up first (TODO 4)
+  PASS  checkLogin lets in the right email and password, in any capitals and spaces (TODO 4)
+  PASS  checkLogin turns down a wrong password, and never cleans the password (TODO 4)
+  PASS  checkLogin says the same for a wrong email as for a wrong password (TODO 4)
+  PASS  The password box hides what is typed until Show is pressed (TODO 5)
+  PASS  The Show button turns it over, and tells screen readers what it does (TODO 5)
+  PASS  While the app reads the phone's storage, it shows a spinner (TODO 6)
+  PASS  Who is logged in decides which screens exist (TODO 6)
+  PASS  No screen goes to Welcome by hand: React Navigation does it when user changes (TODO 6)
+  PASS  Sign up checks both boxes, and makes the account only when both are right (TODO 7)
+  PASS  The Sign up boxes ask for the right keyboard and the phone's password help (TODO 7)
+  PASS  Log in asks logIn, and shows its message when the answer is no (TODO 8)
+
+28 of 28 checks passed.
